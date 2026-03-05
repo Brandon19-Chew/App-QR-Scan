@@ -23,7 +23,7 @@ Tap to 'install' the app then agree to scan the app for Google security purpose.
 
 
 
-NOTE : This apk file is only available for ANDRIOD phone. Any IOS phone will not able to download due to complex security and requirement.
+NOTE : This apk file is only available for ANDROID phone. Any IOS phone will not able to download due to complex security and requirement.
 
 注意： 此 APK 文件仅适用于 Android 手机。由于安全机制和系统要求较为复杂，iOS 设备无法下载或安装此应用。
 
